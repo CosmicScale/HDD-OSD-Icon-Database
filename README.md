@@ -1,7 +1,7 @@
 # HDD-OSD Icon Database
-**Game Icon Count: 9,165 / 22,550**  
+**Game Icon Count: 9,170 / 22,550**  
 **VMC Icon Count: 5,440 / 11,016**  
-**Homebrew Icon Count: 618**
+**Homebrew Icon Count: 619**
 
 This is a collection of PlayStation 2 icons created for use with **HDD-OSD/Browser 2.0**. When installing games using the **[PSBBN Definitive Project](https://github.com/CosmicScale/PSBBN-Definitive-Project)** game installer, icons are downloaded from this repository.
 
